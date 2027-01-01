@@ -64,5 +64,134 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Agent Press Wire is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://agentpresswire.dev/
+Agent Press Wire provides a press release API for AI agents, enabling developers to announce product launches, updates, or milestones via simple HTTP calls. Users can submit a product URL and pay in USDC on Base to receive a drafted AP‑style release, which is then published on a public newsroom and optionally distributed through a newswire to hundreds of sites. The service offers tiered pricing, from a $1.00 USDC per basic release to premium distribution packages, and supports custom headlines and body content. It aims to streamline news distribution for AI‑driven products without requiring traditional newswire accounts or extensive onboarding.
+
+**Areas:** press releases · newswire distribution · API · AI agents
+
+## Agent Press Wire on APIs.io
+
+Everything profiled for Agent Press Wire is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/agentpresswire-dev/](https://apis.io/providers/agentpresswire-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Agent Press Wire API](https://apis.io/apis/agentpresswire-dev/agentpresswire-dev-api/) — Agent Press Wire API as documented publicly. Contract generated from the documentation by API Evangelist (2027-01-01); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [PostV1PressReleaseRequest](https://apis.io/schemas/agentpresswire-dev/agentpresswire-dev-post-v1-press-release-request/)
+- [PostV1PressReleaseResponse](https://apis.io/schemas/agentpresswire-dev/agentpresswire-dev-post-v1-press-release-response/)
+- [PostV1WireReleasePremiumRequest](https://apis.io/schemas/agentpresswire-dev/agentpresswire-dev-post-v1-wire-release-premium-request/)
+- [PostV1WireReleasePremiumResponse](https://apis.io/schemas/agentpresswire-dev/agentpresswire-dev-post-v1-wire-release-premium-response/)
+- [PostV1WireReleaseRequest](https://apis.io/schemas/agentpresswire-dev/agentpresswire-dev-post-v1-wire-release-request/)
+- [PostV1WireReleaseResponse](https://apis.io/schemas/agentpresswire-dev/agentpresswire-dev-post-v1-wire-release-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Agentpresswire Dev Context](https://apis.io/jsonld/agentpresswire-dev/agentpresswire-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Agent Press Wire API Rules](https://apis.io/rules/agentpresswire-dev/agentpresswire-dev-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Agent Press Wire Domain Security](https://apis.io/security/agentpresswire-dev/agentpresswire-dev-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://agentpresswire.dev/)
+- [Documentation](https://agentpresswire.dev/openapi.json)
+- [Getting started](https://agentpresswire.dev/launch)
+- [API reference](https://agentpresswire.dev/openapi.json)
+- [Pricing](https://agentpresswire.dev/)
+- [Terms of service](https://agentpresswire.dev/terms)
+- [Privacy policy](https://agentpresswire.dev/privacy)
+
+## API Evangelist rating
+
+**Kin Score 40.3** — developing · rubric 0.47.0 · scored 2027-01-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 51.8 |
+| Contract quality | 55.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 34.9 |
+| Access clarity | 25.5 |
+
+**Agent readiness 23.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
+
+**Regulatory alignment 13.1** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/agentpresswire-dev/](https://apis.io/providers/agentpresswire-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Agent Press Wire: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/agentpresswire-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
